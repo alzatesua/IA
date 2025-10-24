@@ -1,0 +1,16 @@
+src/
+  api/
+    client.ts
+    auth.ts
+  pages/
+    Login.tsx
+    Dashboard.tsx
+    Farms.tsx
+    Crops.tsx
+    Commerce.tsx
+    Chat.tsx
+  components/
+    NavBar.tsx
+    KPICard.tsx
+  main.tsx
+  App.tsx
